@@ -1,0 +1,240 @@
+/******************** Reset ***********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/******************** text ***********************/
+h1 {
+  color: #ffd700;
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 3rem;
+  padding-top: 1.5rem;
+}
+
+.stor_tekst {
+  font-size: 8rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+h2 {
+  color: #ffd700;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  padding-top: 10px;
+}
+
+p {
+  color: #fdfdfe;
+  font-size: 1.25rem;
+}
+
+a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+.thor_intro {
+  max-width: 50%;
+}
+.freja_intro {
+  max-width: 50%;
+}
+
+/******************** padding ***********************/
+.forside_padding {
+  padding-right: 8rem;
+  padding-left: 8rem;
+}
+
+.guder-kolonner ul li {
+  padding-top: 10px;
+  padding-bottom: 40px;
+}
+
+.populære_guder {
+  padding-top: 10px;
+}
+/******************** baggrund ***********************/
+
+.forside_intro {
+  background-color: #2b2b2b;
+  color: #fdfdfe;
+  padding: 0.5rem 0.2rem;
+  border-radius: 8px;
+  padding-right: 2rem;
+  padding-left: 2rem;
+}
+
+/******************** factbox ***********************/
+
+.factbox {
+  width: 80%;
+  padding: 16px;
+  background-color: #2b2b2b;
+  border: 3px solid #ffd700;
+  color: #fdfdfe;
+  font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  box-shadow: 0 0 7px rgba(255, 215, 0, 0.3);
+}
+
+.factbox_padding {
+  padding-bottom: 1rem;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.factbox {
+  order: -1;
+}
+/******************** billeder ***********************/
+.forside1_layout {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+img {
+  padding-bottom: 1rem;
+}
+
+body {
+  background-color: #2b2b2b;
+}
+
+/*********************** menu *************************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #2b2b2b;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #fdfdfe;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #fdfdfe;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ffd700;
+}
+
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #2b2b2b;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+  }
+}
+
+/*********************** footer *************************/
+.om_os {
+  padding-top: 1.3rem;
+}
+.privacy {
+  padding-top: 1.3rem;
+}
+.fooder {
+  border-top: 4px solid #ffd700;
+}
